@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="mn">
+
+<head>
+
+<meta charset="UTF-8">
+<title>NGNA Бодлогын сан</title>
+
+<style>
+
+body{
+    margin:0;
+    background:#f0f0f0;
+    font-family:Arial;
+}
+
+
+header{
+
+    background:#1976d2;
+    color:white;
+    text-align:center;
+    padding:20px;
+    font-size:35px;
+
+}
+
+
+
+.user{
+
+    text-align:center;
+    font-size:22px;
+    margin:20px;
+
+}
+
+
+
+.menu{
+
+    text-align:center;
+    margin:20px;
+
+}
+
+
+
+button{
+
+    padding:10px 20px;
+    margin:5px;
+    font-size:16px;
+    cursor:pointer;
+
+}
+
+
+
+.container{
+
+    width:900px;
+    margin:30px auto;
+
+}
+
+
+
+.problem{
+
+    display:block;
+    text-decoration:none;
+    color:black;
+    background:white;
+    border:1px solid #cccccc;
+    border-radius:10px;
+    margin-bottom:20px;
+    padding:20px;
+    transition:0.2s;
+
+}
+
+
+
+.problem:hover{
+
+    background:#e8f0ff;
+
+}
+
+
+
+.id{
+
+    font-size:25px;
+    color:#1976d2;
+    font-weight:bold;
+
+}
+
+
+
+.name{
+
+    font-size:22px;
+    margin-left:20px;
+
+}
+
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+NGNA Бодлогын сан
+
+</header>
+
+
+
+<div class="user">
+
+{{USER}}
+
+</div>
+
+
+
+
+<div class="menu">
+
+
+<a href="/register.html">
+
+<button>
+Бүртгүүлэх
+</button>
+
+</a>
+
+
+
+<a href="/login.html">
+
+<button>
+Нэвтрэх
+</button>
+
+</a>
+
+
+
+<a href="/logout">
+
+<button>
+Гарах
+</button>
+
+</a>
+
+
+</div>
+
+
+
+
+
+<div class="container">
+
+
+<!-- Ranking -->
+
+<a class="problem" href="/ranking.html">
+
+
+<span class="id">
+
+🏆
+
+</span>
+
+
+<span class="name">
+
+Ranking
+
+</span>
+
+
+</a>
+
+
+
+
+<!-- Problem 10001 -->
+
+
+<a class="problem" href="/problems/10001.html">
+
+
+<span class="id">
+
+10001
+
+</span>
+
+
+<span class="name">
+
+Хоёр тооны нийлбэр
+
+</span>
+
+
+</a>
+
+
+<!-- Problem 10002 -->
+
+
+<a class="problem" href="/problems/10002.html">
+
+
+<span class="id">
+
+10002
+
+</span>
+
+
+<span class="name">
+
+ХИЕХ
+
+</span>
+
+
+</a>
+
+
+
+</div>
+
+
+
+</body>
+
+</html>
